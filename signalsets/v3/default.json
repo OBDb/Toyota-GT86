@@ -250,6 +250,10 @@
   "signals": [
     {"id": "GT86_FLI_VOL", "path": "Fuel", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "liters" }, "name": "Fuel level, volume", "suggestedMetric": "fuelTankLevel"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "01"}, "freq": 5, "filter": { "to": 2016 },
+  "signals": [
+    {"id": "GT86_EOT", "path": "Engine", "fmt": {"bix": 224, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "21"}, "freq": 5, "filter": { "to": 2019 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
     {"id": "GT86_CC_SPD", "path": "Cruise control", "fmt": {"bix": 8, "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Cruise control speed"}

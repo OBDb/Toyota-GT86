@@ -201,7 +201,7 @@ unsupported_commands_by_ecu:
   - 7D2.7DA.221F4A
   - 7D2.7DA.221F9A
   "7E0":
-  - 7E0.7E8.2101
+  - 7E0.7E8.2101|fc=1,f=-2016:GT86_EOT
   - 7E0.7E8.2103
   - 7E0.7E8.2106
   - 7E0.7E8.2121|f=-2019:GT86_CC_SPD
